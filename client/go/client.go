@@ -12,7 +12,7 @@ import (
 	"time"
 )
 
-const API_BASE = "http://localhost:8080/api/v1"
+const API_BASE = "http://localhost:8084/api/v1"
 
 // Client struct for Go
 type Client struct {
