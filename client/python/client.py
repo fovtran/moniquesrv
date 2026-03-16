@@ -4,7 +4,7 @@ import os
 import requests
 import time
 
-API_BASE = "http://localhost:8084/api/v1"
+API_BASE = "http://192.168.0.12:8084/api/v1"
 
 class ExecutionClient:
     def __init__(self, base_url=API_BASE):
@@ -36,7 +36,7 @@ class ExecutionClient:
 
         try:
             response = requests.post(f"{self.base_url}/submit", json=payload)
-            response.raise_for_status()
+#            response.raise_for_status()
             data = response.json()
             return data.get("job_id")
         except requests.exceptions.RequestException as e:

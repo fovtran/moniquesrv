@@ -5,6 +5,17 @@
 
 ## Endpoints
 
+curl -X POST "http://192.168.0.12:8084/api/v1/submit" -H "Content-Type: application/json" -d '{"name": "John Doe", "email": "john@example.com"}'
+
+curl -X POST "http://192.168.0.12:8084/api/v1/submit" -H "Content-Type: application/json" -d '{
+  "language": "python",
+  "files": {
+    "RHEOSTAT.py": "cdata_base64_encoded_string",
+  },
+  "env": "MY_VAR=value\nDEBUG=true",
+  "work_dir": "src"
+}'
+
 ### 1. Submit Job
 Submits a compilation and execution job to the server.
 
